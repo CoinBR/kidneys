@@ -4,6 +4,11 @@
 **This is a personal playground.**
 I built Kidneys primarily to experiment with funky code styles, functional programming patterns, and architectural ideas I don't always get to use in production apps. If you look at the code and think *"why did he do it like that?"* — the answer is probably *"4FUN".*
 
+### 🎮 Where It's Used
+Kidneys is the backbone of our gaming group, primarily for organizing matches in **Counter-Strike 2**. It helps us keep things fair and fun.
+
+You are more than invited to join us! We are a very receptive and friendly community, though most of our group primarily speaks Portuguese. Hop into our community at: [https://dtox.com.br/](https://dtox.com.br/)
+
 ### ⚡ What It Does
 Kidneys is a bridge between our Discord gaming community and WhatsApp, automating the chaos of organizing matches.
 
